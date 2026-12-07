@@ -2,8 +2,8 @@
 
 > [!IMPORTANT]
 > This repository is archived. The `jsr` npm package is now built from
-> [jsr-io/cli](https://github.com/jsr-io/cli), starting with 0.15.0. Please
-> open issues and pull requests there.
+> [jsr-io/cli](https://github.com/jsr-io/cli), starting with 0.15.0. Please open
+> issues and pull requests there.
 
 The JSR npm CLI integrates JSR (JavaScript Registry) packages with npm-based
 projects, facilitating the use of JSR packages in environments that
